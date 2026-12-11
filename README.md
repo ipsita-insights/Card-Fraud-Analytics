@@ -172,54 +172,39 @@ The dashboard consists of five analytical pages.
 
 ## 📊 Power BI Dashboard Preview
 
-The project features an interactive five-page Power BI dashboard developed to analyse card transactions, fraudulent activities, financial losses, suspicious transaction behaviour and detection performance.
+The interactive Power BI dashboard provides descriptive insights into card transaction patterns, fraudulent activities, financial losses, suspicious transaction behaviour and rule-based detection performance.
 
-### Dashboard Pages
+### 1. Cover Page
 
-| Dashboard Page | Preview Link |
-|---|---|
-| 01. Cover Page | [View Cover Page](./01_Cover_Page.png) |
-| 02. Executive Overview | [View Executive Overview](./02_Executive_Overview.png) |
-| 03. Fraud Loss Analysis | [View Fraud Loss Analysis](./03_Fraud_Loss_Analysis.png) |
-| 04. Fraud Behaviour & Patterns | [View Fraud Behaviour & Patterns](./04_Fraud_Behaviour_Patterns.png) |
-| 05. Detection Performance | [View Detection Performance](./05_Detection_Performance.png) |
+Introduces the Card Fraud Analytics project and its analytical scope.
 
-### Dashboard Screenshots
+![Dashboard Cover Page](./01_Cover%20page.png)
 
-<details>
-<summary><b>01. Cover Page</b></summary>
+### 2. Executive Overview
 
-![Cover Page](./01_Cover_Page.png)
+Provides an overview of transaction volume, fraud distribution, card activity and key fraud-related performance indicators.
 
-</details>
+![Executive Overview](./02_Ececutive_Overview.png)
 
-<details>
-<summary><b>02. Executive Overview</b></summary>
+### 3. Fraud Loss Analysis
 
-![Executive Overview](./02_Executive_Overview.png)
-
-</details>
-
-<details>
-<summary><b>03. Fraud Loss Analysis</b></summary>
+Examines gross fraud losses, net fraud losses, recovered amounts and financial exposure across different transaction dimensions.
 
 ![Fraud Loss Analysis](./03_Fraud_Loss_Analysis.png)
 
-</details>
+### 4. Fraud Behaviour & Patterns
 
-<details>
-<summary><b>04. Fraud Behaviour & Patterns</b></summary>
+Explores suspicious transaction behaviour, cross-border activities, transaction channels, merchant categories and behavioural indicators associated with potentially fraudulent transactions.
 
-![Fraud Behaviour & Patterns](./04_Fraud_Behaviour_Patterns.png)
+![Fraud Behaviour and Patterns](./04_Fraud_behaviour_%26_patterns.png)
 
-</details>
+### 5. Detection Performance
 
-<details>
-<summary><b>05. Detection Performance</b></summary>
+Evaluates the rule-based transaction review mechanism using a confusion matrix, precision, recall and F1-score to understand its effectiveness in identifying fraudulent transactions.
 
 ![Detection Performance](./05_Detection_Performance.png)
 
-</details>
+The dashboard provides descriptive and rule-based analytical insights into historical transaction patterns. The review mechanism is heuristic-based and should not be interpreted as a trained machine-learning fraud detection model.
 
 ### 🔗 Explore Project Resources
 
