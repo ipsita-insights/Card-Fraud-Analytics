@@ -172,23 +172,63 @@ The dashboard consists of five analytical pages.
 
 ## 📊 Power BI Dashboard Preview
 
-An interactive five-page Power BI dashboard developed to analyse card transactions, fraud-related financial losses, suspicious transaction behaviour and detection performance.
+The project features an interactive five-page Power BI dashboard developed to analyse card transactions, fraudulent activities, financial losses, suspicious transaction behaviour and detection performance.
 
 ### Dashboard Pages
 
-| Dashboard Page | Preview |
+| Dashboard Page | Preview Link |
 |---|---|
-| 01. Cover Page | [View Cover Page](./Dashboard_Screenshots/01_Cover_Page.png) |
-| 02. Executive Overview | [View Executive Overview](./Dashboard_Screenshots/02_Executive_Overview.png) |
-| 03. Fraud Loss Analysis | [View Fraud Loss Analysis](./Dashboard_Screenshots/03_Fraud_Loss_Analysis.png) |
-| 04. Fraud Behaviour & Patterns | [View Fraud Behaviour & Patterns](./Dashboard_Screenshots/04_Fraud_Behaviour_Patterns.png) |
-| 05. Detection Performance | [View Detection Performance](./Dashboard_Screenshots/05_Detection_Performance.png) |
+| 01. Cover Page | [View Cover Page](./01_Cover_Page.png) |
+| 02. Executive Overview | [View Executive Overview](./02_Executive_Overview.png) |
+| 03. Fraud Loss Analysis | [View Fraud Loss Analysis](./03_Fraud_Loss_Analysis.png) |
+| 04. Fraud Behaviour & Patterns | [View Fraud Behaviour & Patterns](./04_Fraud_Behaviour_Patterns.png) |
+| 05. Detection Performance | [View Detection Performance](./05_Detection_Performance.png) |
 
-### 🔗 Explore the Dashboard
+### Dashboard Screenshots
 
-- [**View All Dashboard Screenshots**](./Dashboard_Screenshots/)
-- [**Download Power BI Dashboard (.pbix)**](./PowerBI/05_CARD_FRAUD_ANALYTICS.pbix)
-- [**View Complete Project Documentation**](./Documentation/Card_Fraud_Analytics_Project_Documentation.pdf)
+<details>
+<summary><b>01. Cover Page</b></summary>
+
+![Cover Page](./01_Cover_Page.png)
+
+</details>
+
+<details>
+<summary><b>02. Executive Overview</b></summary>
+
+![Executive Overview](./02_Executive_Overview.png)
+
+</details>
+
+<details>
+<summary><b>03. Fraud Loss Analysis</b></summary>
+
+![Fraud Loss Analysis](./03_Fraud_Loss_Analysis.png)
+
+</details>
+
+<details>
+<summary><b>04. Fraud Behaviour & Patterns</b></summary>
+
+![Fraud Behaviour & Patterns](./04_Fraud_Behaviour_Patterns.png)
+
+</details>
+
+<details>
+<summary><b>05. Detection Performance</b></summary>
+
+![Detection Performance](./05_Detection_Performance.png)
+
+</details>
+
+### 🔗 Explore Project Resources
+
+- 📊 [Download Power BI Dashboard (.pbix)](./05_CARD_FRAUD_ANALYTICS.pbix)
+- 📄 [View Project Documentation (PDF)](./Card_Fraud_Analytics_Project_Documentation.pdf)
+- 📘 [View Data Dictionary (Excel)](./Card_Fraud_Analytics_Data_Dictionary.xlsx)
+- 🖼️ [Explore All Dashboard Screenshots](.)
+
+---
 
 ---
 
